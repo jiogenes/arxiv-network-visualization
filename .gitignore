@@ -1,0 +1,27 @@
+# Virtual Environment
+.venv/
+venv/
+*.pyc
+
+# Databases
+# Allow papers.db for sharing via Git, but ignore other DBs
+papers_private.db
+*.sqlite3
+
+# Vector Stores
+*.faiss
+*.index
+*.map
+
+# Secrets
+.env
+*.env
+
+# IDE and OS files
+.idea/
+.vscode/
+__pycache__/
+.DS_Store
+
+todo
+lib/
